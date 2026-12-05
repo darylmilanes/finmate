@@ -1,6 +1,9 @@
-# FinMate v1.1
+# FinMate v1.2
 Upload all files to the existing GitHub Pages repository root. Existing Firebase configuration and rules are unchanged. No migration required for v1.0 profiles. Refresh the installed app after deployment.
 
 Expenses: select month and pay period, tap +, enter a positive planned amount, and select one-time or monthly recurrence. Monthly both creates a payment in each period. Tap a row to edit that occurrence only; checkbox records paid status. Actual amount defaults to planned if marked paid. Unpaid total excludes paid entries. Recurring schedules can be edited or ended from Manage recurring schedules; template edits affect all non-overridden periods, including historical periods. Use occurrence edits to preserve individual values. Ending a schedule excludes selected month onward. Removing an occurrence stores a skip override. No automatic bank integration or payroll calculation. No spreadsheet migration yet.
 
 Data is stored under finmate_users/{uid}/expenses. Monetary values are integer centavos. Existing rules isolate accounts but do not enforce field validation or single-account exclusivity. Live Firebase, device and upgrade testing pending. Network required for reliable access. Do not enter real records until testing with sample data.
+
+## v1.2
+Income tab: effective-dated salary defaults separately for 15th and month-end; edit payday to save a snapshot and optionally enter actual net received. Other income supports bonus, 13th month and other net amounts. Home shows selected payday expected income less planned expenses and received less paid expenses. These are period movements, not cumulative balances. Withholding tax and contributions are manual inputs, not statutory calculators. Salary is annual/24; ND is annual/divisor/hours × rate × ND hours. Monetary values are integer centavos. Defaults are blank for private amounts; no spreadsheet data is embedded. Saved payday snapshots are not changed by later settings; unsaved projections follow effective-dated defaults. Existing Firestore rules unchanged. Live device and Firebase tests pending.
