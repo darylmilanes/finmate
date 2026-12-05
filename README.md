@@ -28,3 +28,6 @@ Deploy only this ZIP. Private migration JSON is separate. Home > Import, export 
 
 ## v1.9
 Planner is default. Swipe across cutoff columns; desktop drag or use the move icon on touch devices. Moves are occurrence overrides, not contractual changes. Paid cards cannot move. Vacation plans and linked payments are excluded from active views; legacy data remains in Firebase and backups. Known imported Pasay/Baguio payments are excluded; other manually entered travel expenses remain. Savings goals are under More. Cumulative starts at saved forecast opening month. No rules changes.
+
+## v2.0
+Compact iOS styling, contained dialogs, dotted touch drag grip, per-cutoff ordering stored in profile, simplified forecast and debt rows. Drag within a cutoff to reorder; drag across to reschedule unpaid payments. Swipe the board outside the grip.
