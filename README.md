@@ -25,3 +25,6 @@ Home → Import, export and backup. Download TSV template, replace sample with p
 
 ## v1.8
 Deploy only this ZIP. Private migration JSON is separate. Home > Import, export and backup > Restore private JSON / migration. Prefer empty account; existing IDs are skipped, overlapping manual schedules are not detected. Source archive preserves all nonempty workbook cells and formulas, including old sheets; active forecast uses current Expenses only. Imported debts use exact irregular budget slots. Workbook withholding formula is optional and is not a statutory tax engine. Vacation source details are informational, not duplicate cash payments. Baguio date discrepancy is retained in source text. Restore is additive, not destructive; batches may partially complete and can be retried.
+
+## v1.9
+Planner is default. Swipe across cutoff columns; desktop drag or use the move icon on touch devices. Moves are occurrence overrides, not contractual changes. Paid cards cannot move. Vacation plans and linked payments are excluded from active views; legacy data remains in Firebase and backups. Known imported Pasay/Baguio payments are excluded; other manually entered travel expenses remain. Savings goals are under More. Cumulative starts at saved forecast opening month. No rules changes.
