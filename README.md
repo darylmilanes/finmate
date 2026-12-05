@@ -1,11 +1,6 @@
-# FinMate v1.0
-Foundation release. Upload the contents of this directory to the root of your GitHub repository and enable Pages from the main branch/root. No build step. Firebase project finmate-69687 is configured. Firebase client configuration is public by design; security relies on authentication and rules.
+# FinMate v1.1
+Upload all files to the existing GitHub Pages repository root. Existing Firebase configuration and rules are unchanged. No migration required for v1.0 profiles. Refresh the installed app after deployment.
 
-1. Confirm Email/Password is enabled and publish firestore.rules (same rules already supplied).
-2. In Authentication > Settings > Authorized domains, add your actual hosting domain (e.g. darylmilanes.com or darylmilanes.github.io) for auth email flows.
-3. Open the HTTPS deployment. Create account, set profile, sign out and sign back in. Test password reset. On iOS Safari use Share > Add to Home Screen; Android use browser install menu.
-4. Verify a second account cannot read/write the first account's UID path using the rules simulator or emulator.
+Expenses: select month and pay period, tap +, enter a positive planned amount, and select one-time or monthly recurrence. Monthly both creates a payment in each period. Tap a row to edit that occurrence only; checkbox records paid status. Actual amount defaults to planned if marked paid. Unpaid total excludes paid entries. Recurring schedules can be edited or ended from Manage recurring schedules; template edits affect all non-overridden periods, including historical periods. Use occurrence edits to preserve individual values. Ending a schedule excludes selected month onward. Removing an occurrence stores a skip override. No automatic bank integration or payroll calculation. No spreadsheet migration yet.
 
-This release permits separate private accounts, not a single UID allowlist. No financial data is imported or embedded. Expenses, income, debt and forecast tabs are explicitly marked as future modules. No financial calculations yet. Profile data is cloud-stored; only welcome preference is local. Offline shell is cached, but Firebase modules and authentication require connectivity; full offline use is not supported. No live Firebase, device or deployment testing performed. Rules are unchanged from the previously supplied dedicated-project rules. Future releases should add field validation, account deletion/export and migration. Do not enter banking credentials.
-
-Commit: Initial FinMate v1.0 PWA foundation
+Data is stored under finmate_users/{uid}/expenses. Monetary values are integer centavos. Existing rules isolate accounts but do not enforce field validation or single-account exclusivity. Live Firebase, device and upgrade testing pending. Network required for reliable access. Do not enter real records until testing with sample data.
