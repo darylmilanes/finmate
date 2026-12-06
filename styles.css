@@ -44,3 +44,24 @@ body.plannerMode .matrixSheet .gestureCell,body.plannerMode .matrixSheet .matrix
 
 /* v2.8 */
 :root{--ui-radius:12px}button,input,select,textarea,.panel,.columnPicker{border-radius:var(--ui-radius)}dialog{border-radius:var(--ui-radius)}.matrixSheet input,.matrixSheet .gestureCell{border-radius:0}#sidebarToggle{display:none;margin-left:8px;min-width:40px;padding:4px 10px}body:has(#app:not([hidden])) #sidebarToggle{display:block}dialog.sideMenu{position:fixed;inset:0 auto 0 0;margin:0;height:100dvh;max-height:100dvh;width:min(320px,85vw);border-radius:0 12px 12px 0;overflow:auto;padding:16px}dialog.sideMenu button{display:block;width:100%;text-align:left;margin:8px 0}#nav button{flex:1}
+
+/* v2.9 unified surfaces and keyboard-aware sheets */
+:root{--app-surface:#fff;--ui-radius:10px;--visible-height:100dvh}
+html,body,main,#app,#page,header,nav,#nav,.panel,.planner,.matrixBoard,.sheetBoard,dialog,dialog.sideMenu{background:var(--app-surface)!important}
+body.plannerMode .planner,body.plannerMode .matrixBoard,.matrixBoard,.sheetBoard{border-radius:0!important;box-shadow:none!important}
+body.plannerMode .planner{padding:0!important;border:0!important}
+body.plannerMode main{padding:2px 4px!important}
+body.plannerMode:has(#app:not([hidden])){height:var(--visible-height);max-height:var(--visible-height)}
+body.plannerMode .matrixBoard{scroll-padding-top:48px;scroll-padding-bottom:16px}
+body.plannerMode.sheetEditing #nav{display:none!important}
+body.plannerMode.sheetEditing .matrixBoard{padding-bottom:16px}
+.matrixSheet .gestureCell input{scroll-margin-block:48px 16px}
+dialog.sideMenu{inset:0 0 0 auto;margin:0;height:var(--visible-height);max-height:var(--visible-height);width:min(320px,85vw);border-radius:10px 0 0 10px!important;padding:12px 16px;box-sizing:border-box;border:0;animation:drawerIn .18s ease-out}
+.drawerHead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.drawerHead h2{margin:0}
+dialog.sideMenu .drawerHead button{width:40px;min-height:40px;margin:0;text-align:center;padding:0;font-size:24px}
+dialog.sideMenu>button{margin:0 0 4px!important;border-radius:8px;background:transparent;text-align:left;min-height:46px;padding:10px 12px;border-bottom:1px solid #e6e8ec}
+dialog.sideMenu>button:active{background:#f2f2f7}
+dialog.sideMenu>button.drawerSignout{color:#b42335;margin-top:12px!important;border-bottom:0}
+@keyframes drawerIn{from{transform:translateX(100%)}to{transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){dialog.sideMenu{animation:none}}

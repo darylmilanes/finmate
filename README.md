@@ -55,3 +55,6 @@ Planner starts at forecast start, with 24 cutoffs. Columns control hides individ
 
 ## v2.7
 Planner permits clearing unpaid debt occurrences. Income uses a 12-month editable payroll matrix; edits create individual payday snapshots. Existing defaults and extra-income dialogs remain available. Paid history remains protected.
+
+## v2.9
+Unified white application surfaces, right-side drawer with outside dismissal, keyboard-aware sheet viewport. Expenses removed from drawer; stored records retained. Live iOS testing pending.
