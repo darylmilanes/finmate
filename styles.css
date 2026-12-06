@@ -68,3 +68,7 @@ dialog.sideMenu>button.drawerSignout{color:#b42335;margin-top:12px!important;bor
 
 /* Square spreadsheet containers */
 #app #page .planner,#app #page .panel:has(.matrixBoard),#app #page .panel:has(.sheetBoard),#app #page .matrixBoard,#app #page .sheetBoard,#app #page .incomeBoard,#app #page .matrixSheet,#app #page .plannerSheet,#app #page .matrixSheet th,#app #page .matrixSheet td{border-radius:0!important;box-shadow:none!important}
+
+/* v3.1: remove clipping at every spreadsheet ancestor */
+html body.plannerMode main,html body.plannerMode #app,html body.plannerMode #page,html body.plannerMode #page .planner,html body.plannerMode #page .matrixBoard,html body #page .incomeSheetPanel,html body #page .incomeBoard,html body #page .sheetBoard,html body #page table{border-radius:0!important;clip-path:none!important;mask:none!important;-webkit-mask:none!important;box-shadow:none!important}
+body.plannerMode #page .planner{overflow:visible!important}body.plannerMode #page .matrixBoard{overflow:auto!important}.incomeEntrySchedule{display:grid;grid-template-columns:1fr 1fr;gap:8px}.incomeEntrySchedule label{min-width:0}.incomeEntrySchedule input,.incomeEntrySchedule select{width:100%;min-width:0}
