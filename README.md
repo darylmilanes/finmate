@@ -32,5 +32,8 @@ Planner is default. Swipe across cutoff columns; desktop drag or use the move ic
 ## v2.0
 Compact iOS styling, contained dialogs, dotted touch drag grip, per-cutoff ordering stored in profile, simplified forecast and debt rows. Drag within a cutoff to reorder; drag across to reschedule unpaid payments. Swipe the board outside the grip.
 
-## v2.1
+## v2.2
 Spreadsheet planner: inline occurrence name and amount edits, one-time payable entry, cutoff totals and drag scheduling. Existing recurring and debt setup screens remain.
+
+## v2.2
+Aligned payable-name rows, grouped month headers, inline amounts, row ordering and bottom financial summaries. Same-name payments share a row; multiple occurrences remain individually editable.
