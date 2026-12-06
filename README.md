@@ -1,3 +1,7 @@
+# FinMate v2.5
+
+Compact Planner, three navigation tabs, explicit row add/delete with confirmation, temporary validation messages. Deletion removes matching templates and overrides across all dates; paid rows are protected. Back up before deleting. Refresh is available in More.
+
 # FinMate v1.7
 Upload all files to the existing GitHub Pages repository root. Existing Firebase configuration and rules are unchanged. No migration required for v1.0 profiles. Refresh the installed app after deployment.
 
