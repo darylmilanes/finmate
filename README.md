@@ -37,3 +37,6 @@ Spreadsheet planner: inline occurrence name and amount edits, one-time payable e
 
 ## v2.2
 Aligned payable-name rows, grouped month headers, inline amounts, row ordering and bottom financial summaries. Same-name payments share a row; multiple occurrences remain individually editable.
+
+## v2.3
+12-month matrix; tap to edit, hold for 420 ms to move a payment within its row or reorder a row. Tap the blank row name to create a payable, then enter amounts. Occupied destinations are rejected; paid cells are locked. Existing shared expense and income collections remain the source of calculations. Safari gesture behavior requires device testing.
