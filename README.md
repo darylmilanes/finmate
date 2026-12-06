@@ -1,4 +1,4 @@
-# FinMate v2.5
+# FinMate v2.6
 
 Compact Planner, three navigation tabs, explicit row add/delete with confirmation, temporary validation messages. Deletion removes matching templates and overrides across all dates; paid rows are protected. Back up before deleting. Refresh is available in More.
 
@@ -47,3 +47,8 @@ Aligned payable-name rows, grouped month headers, inline amounts, row ordering a
 
 ## v2.4
 Planner starts at forecast start, with 24 cutoffs. Columns control hides individual cutoffs without changing calculations. Drag ghost and destination feedback; planner scroll area sits above navigation.
+
+## v2.6
+- Compact spreadsheet: 11px display text, approximately 23px payable rows, 132px name column and 94px cutoff columns on phones. Editing retains 16px input text to avoid Safari focus zoom.
+- Refined toolbar and dialog buttons, with separated Cancel and destructive Delete actions. Existing confirmation, gesture, data and calculation logic retained.
+- Actual iPhone rendering and live Firebase tests remain pending.
