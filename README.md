@@ -1,4 +1,4 @@
-# FinMate v2.6
+# FinMate v2.7
 
 Compact Planner, three navigation tabs, explicit row add/delete with confirmation, temporary validation messages. Deletion removes matching templates and overrides across all dates; paid rows are protected. Back up before deleting. Refresh is available in More.
 
@@ -52,3 +52,6 @@ Planner starts at forecast start, with 24 cutoffs. Columns control hides individ
 - Compact spreadsheet: 11px display text, approximately 23px payable rows, 132px name column and 94px cutoff columns on phones. Editing retains 16px input text to avoid Safari focus zoom.
 - Refined toolbar and dialog buttons, with separated Cancel and destructive Delete actions. Existing confirmation, gesture, data and calculation logic retained.
 - Actual iPhone rendering and live Firebase tests remain pending.
+
+## v2.7
+Planner permits clearing unpaid debt occurrences. Income uses a 12-month editable payroll matrix; edits create individual payday snapshots. Existing defaults and extra-income dialogs remain available. Paid history remains protected.
