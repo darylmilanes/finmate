@@ -40,3 +40,6 @@ Aligned payable-name rows, grouped month headers, inline amounts, row ordering a
 
 ## v2.3
 12-month matrix; tap to edit, hold for 420 ms to move a payment within its row or reorder a row. Tap the blank row name to create a payable, then enter amounts. Occupied destinations are rejected; paid cells are locked. Existing shared expense and income collections remain the source of calculations. Safari gesture behavior requires device testing.
+
+## v2.4
+Planner starts at forecast start, with 24 cutoffs. Columns control hides individual cutoffs without changing calculations. Drag ghost and destination feedback; planner scroll area sits above navigation.
